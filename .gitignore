@@ -1,0 +1,12 @@
+# Build artifacts
+*.deb
+*.rpm
+
+# Logs
+*.log
+
+# Temp files
+*~
+.DS_Store
+Thumbs.db
+
